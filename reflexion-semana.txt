@@ -1,0 +1,3 @@
+Puedes responder así:
+
+El uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git se relacionan porque todos promueven la colaboración, la responsabilidad y la transparencia. Así como debemos verificar la información antes de compartirla y participar de forma ética en los espacios digitales, Git permite organizar el trabajo en equipo, registrar cambios y colaborar de manera ordenada, evitando errores y facilitando el desarrollo de proyectos.
